@@ -5,11 +5,11 @@ allowBuilds:
   sharp: true
 
 overrides:
-  devalue: "5.9.3"
+  devalue: "5.9.4"
   fast-uri: "3.1.9"
   http-cache-semantics: "4.3.0"
   js-yaml: "4.3.2"
-  sharp: "0.35.5"
+  sharp: "0.35.6"
   smol-toml: "1.9.1"
   svgo: "4.1.0"
   yaml: "2.9.1"
