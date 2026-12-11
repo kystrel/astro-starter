@@ -5,7 +5,7 @@
   "version": "0.0.1",
   "packageManager": "pnpm@11.1.2",
   "engines": {
-    "node": "v24.21.0",
+    "node": ">=24.21.0 <25",
     "pnpm": "11.1.2"
   },
   "scripts": {
